@@ -57,6 +57,6 @@ The model achieved **94.2% accuracy** in license plate detection across test dat
 
 ## 👤 Author
 
-**Sai Narendra Joshi**
-📧 JoshiSaish2004@gmail.com
-🔗 [LinkedIn](https://linkedin.com/in/sai-joshi-423450380)
+**Akash Rajendra Pandhare**
+📧 akashpandhare8530@gmail.com
+🔗 [LinkedIn](https://www.linkedin.com/in/akash-pandhare-666a47350)
